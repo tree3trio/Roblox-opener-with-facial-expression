@@ -10,12 +10,12 @@ Includes streak checking + cooldown to reduce false triggers.
 ---
 
 ## Features
-✅ Webcam emotion detection (DeepFace)  
-✅ Checks emotion every N frames (performance-friendly)  
-✅ Requires consistent emotion for multiple checks (stability)  
-✅ Cooldown timer to prevent spam opening tabs  
-✅ Ignores tiny / far faces (min face size)  
-✅ On-screen UI showing emotion streak + confidence  
+Webcam emotion detection (DeepFace)  
+Checks emotion every N frames (performance-friendly)  
+Requires consistent emotion for multiple checks (stability) 
+Cooldown timer to prevent spam opening tabs  
+Ignores tiny / far faces (min face size)  
+On-screen UI showing emotion streak + confidence  
 
 ---
 
