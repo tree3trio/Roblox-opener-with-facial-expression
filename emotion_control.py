@@ -3,7 +3,6 @@ import time
 import webbrowser
 from deepface import DeepFace
 
-# =========================
 # CONFIG
 
 YOUTUBE_URL = "https://www.youtube.com/watch?v=PppkNH3bKV4&list=RDPppkNH3bKV4&start_radio=1"
@@ -31,7 +30,7 @@ def open_roblox():
 def main():
     cap = cv2.VideoCapture(CAMERA_INDEX)
     if not cap.isOpened():
-        raise RuntimeError("❌ Webcam not detected")
+        raise RuntimeError(" Webcam not detected")
 
     last_action_time = 0
     streak_emotion = None
@@ -81,14 +80,14 @@ def main():
             except Exception:
                 emotion = None
 
-            # ===== emotion streak logic =====
+            #emotion streak logic 
             if emotion == streak_emotion:
                 streak_count += 1
             else:
                 streak_emotion = emotion
                 streak_count = 1
 
-            # ===== trigger action =====
+            #trigger action
             now = time.time()
             if (
                 streak_emotion in ["sad", "happy"]
@@ -140,3 +139,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
